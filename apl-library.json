@@ -1,0 +1,20 @@
+{
+  "name": "phylo_treetime",
+  "package": "phylo-treetime",
+  "version": "1.0.0",
+  "title": "مكتبة phylo_treetime — مكتبة treetime للغة APL للغة APL",
+  "description": "مكتبة treetime للغة APL. كلمات عربية للغة APL تلف حزمة treetime.",
+  "entry": "phylo_treetime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "phylo-treetime"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "phylo_treetime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-phylo_treetime"
+}
